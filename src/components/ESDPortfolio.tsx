@@ -169,7 +169,7 @@ const ESDPortfolio = () => {
             ESD <span className="text-gradient">Portfolio</span>
           </h2>
           <p className="text-sm sm:text-base text-muted-foreground max-w-2xl mx-auto px-4">
-            Weekly learning journey and professional development — a curated summary of sessions, industry visits, key takeaways, learning outcomes, and personal reflections.
+            Weekly learning journey through industry insights and professional development
           </p>
         </div>
 
@@ -177,10 +177,12 @@ const ESDPortfolio = () => {
           {esdWeeks.map((week, index) => {
             const Icon = weekIcons[index];
             return (
-              <Card 
+              <Card
                 key={week.week}
                 className="hover:shadow-[var(--shadow-hover)] transition-all"
                 style={{ background: 'var(--gradient-card)' }}
+                data-aos="fade-up"
+                data-aos-delay={index * 80}
               >
                 <CardHeader className="p-4 sm:p-6">
                   <div className="flex items-start justify-between mb-3">
