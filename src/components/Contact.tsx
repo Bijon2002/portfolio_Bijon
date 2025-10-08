@@ -30,31 +30,30 @@ const Contact = () => {
   };
 
   return (
-    <section id="contact" className="py-20">
-      <div className="container mx-auto px-4">
-        <div className="text-center mb-16 animate-fade-in">
-          <h2 className="text-4xl lg:text-5xl font-bold mb-4">
+    <section id="contact" className="py-12 sm:py-16 lg:py-20">
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center mb-12 sm:mb-16 animate-fade-in">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-3 sm:mb-4">
             Get In <span className="text-gradient">Touch</span>
           </h2>
-          <p className="text-muted-foreground max-w-2xl mx-auto">
+          <p className="text-sm sm:text-base text-muted-foreground max-w-2xl mx-auto px-4">
             Have a project in mind or just want to connect? I'd love to hear from you!
           </p>
         </div>
 
-        <div className="grid lg:grid-cols-2 gap-12 max-w-6xl mx-auto">
-          <div className="space-y-6">
+        <div className="grid lg:grid-cols-2 gap-8 sm:gap-10 lg:gap-12 max-w-6xl mx-auto">
+          <div className="space-y-4 sm:space-y-6">
             <Card className="hover:shadow-[var(--shadow-hover)] transition-all">
-              <CardContent className="flex items-start gap-4 p-6">
-                <div className="p-3 rounded-lg bg-accent/10">
-                  <Mail className="w-6 h-6 text-accent" />
+              <CardContent className="flex items-start gap-3 sm:gap-4 p-4 sm:p-6">
+                <div className="p-2.5 sm:p-3 rounded-lg bg-accent/10 flex-shrink-0">
+                  <Mail className="w-5 h-5 sm:w-6 sm:h-6 text-accent" />
                 </div>
-                <div>
-                  <h3 className="font-semibold mb-2">Email</h3>
-                  <a href="mailto:nesanthenu@gmail.com" className="text-muted-foreground hover:text-accent transition-colors">
+                <div className="min-w-0">
+                  <h3 className="font-semibold mb-1.5 sm:mb-2 text-sm sm:text-base">Email</h3>
+                  <a href="mailto:nesanthenu@gmail.com" className="text-xs sm:text-sm text-muted-foreground hover:text-accent transition-colors block break-all">
                     nesanthenu@gmail.com
                   </a>
-                  <br />
-                  <a href="mailto:sinthujanr@sliit.lk" className="text-muted-foreground hover:text-accent transition-colors">
+                  <a href="mailto:sinthujanr@sliit.lk" className="text-xs sm:text-sm text-muted-foreground hover:text-accent transition-colors block break-all">
                     sinthujanr@sliit.lk
                   </a>
                 </div>
@@ -62,13 +61,13 @@ const Contact = () => {
             </Card>
 
             <Card className="hover:shadow-[var(--shadow-hover)] transition-all">
-              <CardContent className="flex items-start gap-4 p-6">
-                <div className="p-3 rounded-lg bg-accent/10">
-                  <Phone className="w-6 h-6 text-accent" />
+              <CardContent className="flex items-start gap-3 sm:gap-4 p-4 sm:p-6">
+                <div className="p-2.5 sm:p-3 rounded-lg bg-accent/10 flex-shrink-0">
+                  <Phone className="w-5 h-5 sm:w-6 sm:h-6 text-accent" />
                 </div>
-                <div>
-                  <h3 className="font-semibold mb-2">Phone</h3>
-                  <a href="tel:+94763031959" className="text-muted-foreground hover:text-accent transition-colors">
+                <div className="min-w-0">
+                  <h3 className="font-semibold mb-1.5 sm:mb-2 text-sm sm:text-base">Phone</h3>
+                  <a href="tel:+94763031959" className="text-xs sm:text-sm text-muted-foreground hover:text-accent transition-colors">
                     +94 76 303 1959
                   </a>
                 </div>
@@ -76,13 +75,13 @@ const Contact = () => {
             </Card>
 
             <Card className="hover:shadow-[var(--shadow-hover)] transition-all">
-              <CardContent className="flex items-start gap-4 p-6">
-                <div className="p-3 rounded-lg bg-accent/10">
-                  <MapPin className="w-6 h-6 text-accent" />
+              <CardContent className="flex items-start gap-3 sm:gap-4 p-4 sm:p-6">
+                <div className="p-2.5 sm:p-3 rounded-lg bg-accent/10 flex-shrink-0">
+                  <MapPin className="w-5 h-5 sm:w-6 sm:h-6 text-accent" />
                 </div>
-                <div>
-                  <h3 className="font-semibold mb-2">Location</h3>
-                  <p className="text-muted-foreground">
+                <div className="min-w-0">
+                  <h3 className="font-semibold mb-1.5 sm:mb-2 text-sm sm:text-base">Location</h3>
+                  <p className="text-xs sm:text-sm text-muted-foreground">
                     Vigneswara Lane, Atchuvely South<br />
                     Jaffna, Sri Lanka
                   </p>
@@ -92,13 +91,13 @@ const Contact = () => {
           </div>
 
           <Card className="hover:shadow-[var(--shadow-hover)] transition-all">
-            <CardHeader>
-              <CardTitle>Send a Message</CardTitle>
+            <CardHeader className="p-4 sm:p-6">
+              <CardTitle className="text-lg sm:text-xl">Send a Message</CardTitle>
             </CardHeader>
-            <CardContent>
-              <form onSubmit={handleSubmit} className="space-y-4">
+            <CardContent className="p-4 sm:p-6 pt-0">
+              <form onSubmit={handleSubmit} className="space-y-3 sm:space-y-4">
                 <div>
-                  <Label htmlFor="name">Name</Label>
+                  <Label htmlFor="name" className="text-sm">Name</Label>
                   <Input
                     id="name"
                     name="name"
@@ -106,11 +105,12 @@ const Contact = () => {
                     onChange={handleChange}
                     required
                     placeholder="Your name"
+                    className="mt-1.5"
                   />
                 </div>
                 
                 <div>
-                  <Label htmlFor="email">Email</Label>
+                  <Label htmlFor="email" className="text-sm">Email</Label>
                   <Input
                     id="email"
                     name="email"
@@ -119,11 +119,12 @@ const Contact = () => {
                     onChange={handleChange}
                     required
                     placeholder="your.email@example.com"
+                    className="mt-1.5"
                   />
                 </div>
                 
                 <div>
-                  <Label htmlFor="subject">Subject</Label>
+                  <Label htmlFor="subject" className="text-sm">Subject</Label>
                   <Input
                     id="subject"
                     name="subject"
@@ -131,11 +132,12 @@ const Contact = () => {
                     onChange={handleChange}
                     required
                     placeholder="What's this about?"
+                    className="mt-1.5"
                   />
                 </div>
                 
                 <div>
-                  <Label htmlFor="message">Message</Label>
+                  <Label htmlFor="message" className="text-sm">Message</Label>
                   <Textarea
                     id="message"
                     name="message"
@@ -144,6 +146,7 @@ const Contact = () => {
                     required
                     placeholder="Your message here..."
                     rows={5}
+                    className="mt-1.5"
                   />
                 </div>
                 

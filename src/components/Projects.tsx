@@ -39,48 +39,48 @@ const projects = [
 
 const Projects = () => {
   return (
-    <section id="projects" className="py-20 bg-secondary/30">
-      <div className="container mx-auto px-4">
-        <div className="text-center mb-16 animate-fade-in">
-          <h2 className="text-4xl lg:text-5xl font-bold mb-4">
+    <section id="projects" className="py-12 sm:py-16 lg:py-20 bg-secondary/30">
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center mb-12 sm:mb-16 animate-fade-in">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-3 sm:mb-4">
             Featured <span className="text-gradient">Projects</span>
           </h2>
-          <p className="text-muted-foreground max-w-2xl mx-auto">
+          <p className="text-sm sm:text-base text-muted-foreground max-w-2xl mx-auto px-4">
             Real-world applications showcasing technical expertise and problem-solving abilities
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-8">
+        <div className="grid sm:grid-cols-2 gap-6 sm:gap-8">
           {projects.map((project, index) => (
             <Card 
               key={index}
               className="overflow-hidden hover:shadow-[var(--shadow-hover)] transition-all hover:scale-[1.02] group"
             >
-              <div className="relative h-48 overflow-hidden">
+              <div className="relative h-40 sm:h-48 overflow-hidden">
                 <img 
                   src={project.image} 
                   alt={`${project.name} screenshot`}
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
                 />
-                <div className="absolute top-4 right-4">
-                  <Badge variant="secondary" className="bg-background/90">
+                <div className="absolute top-3 sm:top-4 right-3 sm:right-4">
+                  <Badge variant="secondary" className="bg-background/90 text-xs sm:text-sm">
                     {project.type}
                   </Badge>
                 </div>
               </div>
               
-              <CardHeader>
-                <CardTitle className="flex items-center justify-between">
-                  {project.name}
-                  <ExternalLink className="w-5 h-5 text-accent opacity-0 group-hover:opacity-100 transition-opacity" />
+              <CardHeader className="p-4 sm:p-6">
+                <CardTitle className="flex items-center justify-between text-base sm:text-lg">
+                  <span className="pr-2">{project.name}</span>
+                  <ExternalLink className="w-4 h-4 sm:w-5 sm:h-5 text-accent opacity-0 group-hover:opacity-100 transition-opacity flex-shrink-0" />
                 </CardTitle>
-                <CardDescription>{project.description}</CardDescription>
+                <CardDescription className="text-xs sm:text-sm">{project.description}</CardDescription>
               </CardHeader>
               
-              <CardContent>
-                <div className="flex flex-wrap gap-2">
+              <CardContent className="p-4 sm:p-6 pt-0">
+                <div className="flex flex-wrap gap-1.5 sm:gap-2">
                   {project.technologies.map((tech) => (
-                    <Badge key={tech} variant="outline" className="border-accent/50">
+                    <Badge key={tech} variant="outline" className="border-accent/50 text-xs">
                       {tech}
                     </Badge>
                   ))}

@@ -162,18 +162,18 @@ const esdWeeks = [
 
 const ESDPortfolio = () => {
   return (
-    <section id="esd" className="py-20">
-      <div className="container mx-auto px-4">
-        <div className="text-center mb-16 animate-fade-in">
-          <h2 className="text-4xl lg:text-5xl font-bold mb-4">
+    <section id="esd" className="py-12 sm:py-16 lg:py-20">
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center mb-12 sm:mb-16 animate-fade-in">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-3 sm:mb-4">
             ESD <span className="text-gradient">Portfolio</span>
           </h2>
-          <p className="text-muted-foreground max-w-2xl mx-auto">
+          <p className="text-sm sm:text-base text-muted-foreground max-w-2xl mx-auto px-4">
             Weekly learning journey through industry insights and professional development
           </p>
         </div>
 
-        <div className="space-y-8 max-w-5xl mx-auto">
+        <div className="space-y-6 sm:space-y-8 max-w-5xl mx-auto">
           {esdWeeks.map((week, index) => {
             const Icon = weekIcons[index];
             return (
@@ -182,51 +182,51 @@ const ESDPortfolio = () => {
                 className="hover:shadow-[var(--shadow-hover)] transition-all"
                 style={{ background: 'var(--gradient-card)' }}
               >
-                <CardHeader>
+                <CardHeader className="p-4 sm:p-6">
                   <div className="flex items-start justify-between mb-3">
-                    <Badge variant="secondary" className="bg-accent/10 text-accent">
+                    <Badge variant="secondary" className="bg-accent/10 text-accent text-xs sm:text-sm">
                       Week {week.week}
                     </Badge>
                     <div className="p-2 rounded-lg bg-accent/10">
-                      <Icon className="w-5 h-5 text-accent" />
+                      <Icon className="w-4 h-4 sm:w-5 sm:h-5 text-accent" />
                     </div>
                   </div>
-                  <CardTitle className="text-2xl mb-2">{week.title}</CardTitle>
-                  <CardDescription className="text-sm">
+                  <CardTitle className="text-lg sm:text-xl lg:text-2xl mb-2">{week.title}</CardTitle>
+                  <CardDescription className="text-xs sm:text-sm">
                     <span className="font-medium">Lecturer:</span> {week.lecturer}
                   </CardDescription>
                 </CardHeader>
                 
-                <CardContent className="space-y-6">
-                  <p className="text-foreground leading-relaxed">
+                <CardContent className="space-y-4 sm:space-y-6 p-4 sm:p-6 pt-0">
+                  <p className="text-sm sm:text-base text-foreground leading-relaxed">
                     {week.description}
                   </p>
                   
-                  <div className="grid md:grid-cols-2 gap-6">
-                    <div className="space-y-3">
+                  <div className="grid md:grid-cols-2 gap-4 sm:gap-6">
+                    <div className="space-y-2 sm:space-y-3">
                       <div className="flex items-center gap-2">
-                        <Lightbulb className="w-4 h-4 text-accent" />
-                        <h4 className="font-semibold">Key Insights</h4>
+                        <Lightbulb className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-accent flex-shrink-0" />
+                        <h4 className="font-semibold text-sm sm:text-base">Key Insights</h4>
                       </div>
-                      <ul className="space-y-2">
+                      <ul className="space-y-1.5 sm:space-y-2">
                         {week.keyInsights.map((insight, i) => (
-                          <li key={i} className="text-sm text-muted-foreground flex items-start gap-2">
-                            <span className="text-accent mt-1 font-bold">•</span>
+                          <li key={i} className="text-xs sm:text-sm text-muted-foreground flex items-start gap-2">
+                            <span className="text-accent mt-1 font-bold flex-shrink-0">•</span>
                             <span>{insight}</span>
                           </li>
                         ))}
                       </ul>
                     </div>
 
-                    <div className="space-y-3">
+                    <div className="space-y-2 sm:space-y-3">
                       <div className="flex items-center gap-2">
-                        <GraduationCap className="w-4 h-4 text-accent" />
-                        <h4 className="font-semibold">Learning Outcomes</h4>
+                        <GraduationCap className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-accent flex-shrink-0" />
+                        <h4 className="font-semibold text-sm sm:text-base">Learning Outcomes</h4>
                       </div>
-                      <ul className="space-y-2">
+                      <ul className="space-y-1.5 sm:space-y-2">
                         {week.learningOutcomes.map((outcome, i) => (
-                          <li key={i} className="text-sm text-muted-foreground flex items-start gap-2">
-                            <span className="text-accent mt-1 font-bold">•</span>
+                          <li key={i} className="text-xs sm:text-sm text-muted-foreground flex items-start gap-2">
+                            <span className="text-accent mt-1 font-bold flex-shrink-0">•</span>
                             <span>{outcome}</span>
                           </li>
                         ))}
@@ -234,12 +234,12 @@ const ESDPortfolio = () => {
                     </div>
                   </div>
 
-                  <div className="pt-4 border-t border-border">
-                    <h4 className="font-semibold mb-2 flex items-center gap-2">
-                      <Heart className="w-4 h-4 text-accent" />
+                  <div className="pt-3 sm:pt-4 border-t border-border">
+                    <h4 className="font-semibold mb-2 flex items-center gap-2 text-sm sm:text-base">
+                      <Heart className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-accent flex-shrink-0" />
                       Personal Reflection
                     </h4>
-                    <p className="text-sm italic text-muted-foreground bg-secondary/50 p-4 rounded-lg">
+                    <p className="text-xs sm:text-sm italic text-muted-foreground bg-secondary/50 p-3 sm:p-4 rounded-lg">
                       "{week.personalReflection}"
                     </p>
                   </div>
