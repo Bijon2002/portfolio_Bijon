@@ -13,7 +13,7 @@ const competencies = [
 
 const About = () => {
   return (
-    <section id="about" className="py-12 sm:py-16 lg:py-20 bg-secondary/30">
+  <section id="about" className="py-12 sm:py-16 lg:py-20 bg-secondary/30" data-aos="fade-up">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12 sm:mb-16 animate-fade-in">
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-3 sm:mb-4">
@@ -25,7 +25,7 @@ const About = () => {
         </div>
 
         <div className="grid lg:grid-cols-2 gap-8 sm:gap-10 lg:gap-12 items-center mb-12 sm:mb-16">
-          <div className="animate-slide-up">
+          <div className="animate-slide-up" data-aos="zoom-in" data-aos-delay="80">
             <img 
               src={aboutImage} 
               alt="Developer workspace with laptop showing code" 
@@ -33,7 +33,7 @@ const About = () => {
             />
           </div>
 
-          <div className="space-y-4 sm:space-y-6 animate-fade-in px-2 sm:px-0">
+          <div className="space-y-4 sm:space-y-6 animate-fade-in px-2 sm:px-0" data-aos="fade-left" data-aos-delay="160">
             <p className="text-base sm:text-lg leading-relaxed">
               I'm Guganeshan Thenugan, a second-year B.Sc. (Hons) Computer Science and Software Engineering 
               student at SLIIT NORTHERN UNI. My journey in technology has equipped me with strong programming 
@@ -56,6 +56,8 @@ const About = () => {
                 <Card 
                   key={index}
                   className="p-4 sm:p-6 text-center hover:shadow-[var(--shadow-hover)] transition-all hover:scale-105 cursor-default"
+                  data-aos="flip-up"
+                  data-aos-delay={index * 60}
                   style={{ background: 'var(--gradient-card)' }}
                 >
                   <Icon className="w-6 h-6 sm:w-8 sm:h-8 mx-auto mb-2 sm:mb-3 text-accent" />

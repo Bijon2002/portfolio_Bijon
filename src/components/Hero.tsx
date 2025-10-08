@@ -4,7 +4,7 @@ import profileImage from "@/assets/profile.jpg";
 
 const Hero = () => {
   return (
-    <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden pt-16">
+  <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden pt-16" data-aos="fade-up">
       <div 
         className="absolute inset-0 opacity-10"
         style={{ background: 'var(--gradient-hero)' }}
@@ -12,7 +12,7 @@ const Hero = () => {
       
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20 relative z-10">
         <div className="flex flex-col lg:flex-row items-center justify-between gap-8 sm:gap-12 lg:gap-16">
-          <div className="flex-1 text-center lg:text-left animate-fade-in w-full">
+          <div className="flex-1 text-center lg:text-left animate-fade-in w-full" data-aos="fade-right" data-aos-delay="80">
             <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold mb-4 sm:mb-6">
               <span className="block text-foreground mb-2">Guganeshan Thenugan</span>
               <span className="text-gradient">Tech Enthusiast & Developer</span>
@@ -69,7 +69,7 @@ const Hero = () => {
             </div>
           </div>
           
-          <div className="flex-1 flex justify-center lg:justify-end animate-slide-up w-full mt-8 lg:mt-0">
+          <div className="flex-1 flex justify-center lg:justify-end animate-slide-up w-full mt-8 lg:mt-0" data-aos="zoom-in" data-aos-delay="160">
             <div className="relative">
               <div 
                 className="absolute inset-0 rounded-full blur-3xl opacity-30"

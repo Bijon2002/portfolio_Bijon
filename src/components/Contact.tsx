@@ -30,7 +30,7 @@ const Contact = () => {
   };
 
   return (
-    <section id="contact" className="py-12 sm:py-16 lg:py-20">
+  <section id="contact" className="py-12 sm:py-16 lg:py-20" data-aos="fade-up">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12 sm:mb-16 animate-fade-in">
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-3 sm:mb-4">
@@ -42,8 +42,8 @@ const Contact = () => {
         </div>
 
         <div className="grid lg:grid-cols-2 gap-8 sm:gap-10 lg:gap-12 max-w-6xl mx-auto">
-          <div className="space-y-4 sm:space-y-6">
-            <Card className="hover:shadow-[var(--shadow-hover)] transition-all">
+          <div className="space-y-4 sm:space-y-6" data-aos="fade-right" data-aos-delay="80">
+            <Card className="hover:shadow-[var(--shadow-hover)] transition-all" data-aos="fade-up" data-aos-delay="120">
               <CardContent className="flex items-start gap-3 sm:gap-4 p-4 sm:p-6">
                 <div className="p-2.5 sm:p-3 rounded-lg bg-accent/10 flex-shrink-0">
                   <Mail className="w-5 h-5 sm:w-6 sm:h-6 text-accent" />
@@ -60,7 +60,7 @@ const Contact = () => {
               </CardContent>
             </Card>
 
-            <Card className="hover:shadow-[var(--shadow-hover)] transition-all">
+            <Card className="hover:shadow-[var(--shadow-hover)] transition-all" data-aos="fade-up" data-aos-delay="160">
               <CardContent className="flex items-start gap-3 sm:gap-4 p-4 sm:p-6">
                 <div className="p-2.5 sm:p-3 rounded-lg bg-accent/10 flex-shrink-0">
                   <Phone className="w-5 h-5 sm:w-6 sm:h-6 text-accent" />
@@ -74,7 +74,7 @@ const Contact = () => {
               </CardContent>
             </Card>
 
-            <Card className="hover:shadow-[var(--shadow-hover)] transition-all">
+            <Card className="hover:shadow-[var(--shadow-hover)] transition-all" data-aos="fade-up" data-aos-delay="200">
               <CardContent className="flex items-start gap-3 sm:gap-4 p-4 sm:p-6">
                 <div className="p-2.5 sm:p-3 rounded-lg bg-accent/10 flex-shrink-0">
                   <MapPin className="w-5 h-5 sm:w-6 sm:h-6 text-accent" />
@@ -90,7 +90,7 @@ const Contact = () => {
             </Card>
           </div>
 
-          <Card className="hover:shadow-[var(--shadow-hover)] transition-all">
+          <Card className="hover:shadow-[var(--shadow-hover)] transition-all" data-aos="fade-left" data-aos-delay="240">
             <CardHeader className="p-4 sm:p-6">
               <CardTitle className="text-lg sm:text-xl">Send a Message</CardTitle>
             </CardHeader>

@@ -2,7 +2,7 @@ import { Github, Linkedin, Heart } from "lucide-react";
 
 const Footer = () => {
   return (
-    <footer className="bg-primary text-primary-foreground py-8 sm:py-10 lg:py-12">
+  <footer className="bg-primary text-primary-foreground py-8 sm:py-10 lg:py-12" data-aos="fade-up" data-aos-delay="80">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row items-center justify-between gap-4 sm:gap-6">
           <div className="text-center md:text-left">

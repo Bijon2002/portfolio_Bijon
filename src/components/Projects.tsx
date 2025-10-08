@@ -39,7 +39,7 @@ const projects = [
 
 const Projects = () => {
   return (
-    <section id="projects" className="py-12 sm:py-16 lg:py-20 bg-secondary/30">
+  <section id="projects" className="py-12 sm:py-16 lg:py-20 bg-secondary/30" data-aos="fade-up">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12 sm:mb-16 animate-fade-in">
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-3 sm:mb-4">
@@ -52,9 +52,11 @@ const Projects = () => {
 
         <div className="grid sm:grid-cols-2 gap-6 sm:gap-8">
           {projects.map((project, index) => (
-            <Card 
+            <Card
               key={index}
               className="overflow-hidden hover:shadow-[var(--shadow-hover)] transition-all hover:scale-[1.02] group"
+              data-aos="fade-up"
+              data-aos-delay={index * 80}
             >
               <div className="relative h-40 sm:h-48 overflow-hidden">
                 <img 
