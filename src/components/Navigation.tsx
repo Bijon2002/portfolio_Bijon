@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
+import profileImage from '../assets/profile.jpg';
 
 const Navigation = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -19,6 +20,7 @@ const Navigation = () => {
     { href: "#skills", label: "Skills" },
     { href: "#projects", label: "Projects" },
     { href: "#esd", label: "ESD Portfolio" },
+    { href: "#ps", label: "PS Portfolio" },
     { href: "#contact", label: "Contact" },
   ];
 
@@ -26,15 +28,26 @@ const Navigation = () => {
     <nav 
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled 
-          ? "bg-background/95 backdrop-blur-md shadow-[var(--shadow-elegant)]" 
+          ? "bg-transparent backdrop-blur-lg shadow-[var(--shadow-elegant)]" 
           : "bg-transparent"
       }`}
     >
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-16">
-          <a href="#home" className="text-2xl font-bold text-gradient">
-            GT
-          </a>
+          <div className="flex items-center gap-3">
+            <img 
+              src={profileImage} 
+              alt="BIJON" 
+              className={`w-10 h-10 rounded-full object-cover transition-all duration-300 ${
+                isScrolled ? 'opacity-100 scale-100' : 'opacity-0 scale-0'
+              }`}
+            />
+            <a href="#home" className={`text-2xl font-bold transition-all duration-300 ${
+              isScrolled ? "text-[#1e3a8a] opacity-100" : "text-white drop-shadow-lg opacity-0"
+            }`}>
+              BIJON
+            </a>
+          </div>
 
           {/* Desktop Menu */}
           <div className="hidden md:flex items-center gap-8">
@@ -42,7 +55,11 @@ const Navigation = () => {
               <a
                 key={link.href}
                 href={link.href}
-                className="text-foreground hover:text-accent transition-colors font-medium"
+                className={`transition-colors font-medium hover-scale ${
+                  isScrolled 
+                    ? "text-foreground hover:text-accent" 
+                    : "text-white/90 hover:text-white drop-shadow-md"
+                }`}
               >
                 {link.label}
               </a>
@@ -52,7 +69,11 @@ const Navigation = () => {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            className="md:hidden p-2 rounded-lg hover:bg-accent/10 transition-colors"
+            className={`md:hidden p-2 rounded-lg transition-colors ${
+              isScrolled 
+                ? "hover:bg-accent/10" 
+                : "hover:bg-white/10 text-white"
+            }`}
             aria-label="Toggle menu"
           >
             {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
